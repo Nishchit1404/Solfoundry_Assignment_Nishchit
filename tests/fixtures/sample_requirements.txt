@@ -1,0 +1,18 @@
+# Sample requirements for testing
+# Lines starting with # are comments
+
+# Should be classified as issues:
+Login button crashes on Safari 17 when 2FA is enabled
+Payment timeout after 3 seconds on checkout
+Add export to CSV for reports page
+KYC verification fails for blurry IDs
+Users cannot reset password — email link expires instantly
+Dashboard chart renders incorrectly on mobile devices
+
+# Should NOT be classified as issues:
+How does authentication work?
+We should probably look into caching
+Hello
+What is OAuth?
+Can you explain the onboarding flow?
+Maybe we should think about performance someday

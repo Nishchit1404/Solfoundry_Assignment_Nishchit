@@ -1,0 +1,40 @@
+{
+  "data": [
+    {
+      "id": "6bb14c39-7675-4d42-92f8-288f8e51709e",
+      "title": "KYC verification pending for customer REF-3334-65",
+      "description": "Government-issued ID verification failed due to blurry image upload.",
+      "due_date": "2025-12-22T08:13:58.107Z",
+      "priority": "MEDIUM",
+      "status": "IN PROGRESS"
+    },
+    {
+      "id": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+      "title": "Login button unresponsive on Safari 17",
+      "description": "**Summary**: Auth button freezes on click\n**Steps to Reproduce**: 1. Open Safari 17 2. Navigate to login page 3. Click login\n**Expected Behaviour**: Form submits and user is authenticated\n**Actual Behaviour**: Page freezes, no network request sent\n**Impact**: All Safari 17 users blocked from login\n**Affected Area**: auth",
+      "due_date": "2026-03-28T00:00:00.000Z",
+      "priority": "HIGH",
+      "status": "YET TO START"
+    },
+    {
+      "id": "cc525d9e-5388-4423-88b8-13844df6f742",
+      "title": "Safari login broken on v16",
+      "description": "Login flow broken on Safari v16, users see a blank screen after submitting credentials.",
+      "due_date": "2025-06-01T00:00:00.000Z",
+      "priority": "HIGH",
+      "status": "DONE"
+    },
+    {
+      "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "title": "Payment gateway timeout on checkout",
+      "description": "Payment request times out after 3 seconds, causing checkout failure for all users.",
+      "due_date": "2026-03-25T00:00:00.000Z",
+      "priority": "URGENT",
+      "status": "IN PROGRESS"
+    }
+  ],
+  "page_number": 1,
+  "page_size": 10,
+  "total_count": 4,
+  "total_pages": 1
+}
